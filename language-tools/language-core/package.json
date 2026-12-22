@@ -5,13 +5,13 @@
   "exports": "./dist/index.js",
   "devDependencies": {
     "@types/bun": "latest",
-    "@volar/typescript": "^2.4.17"
+    "@volar/typescript": "~2.4.17"
   },
   "peerDependencies": {
     "typescript": "^5"
   },
   "dependencies": {
-    "@volar/language-core": "^2.4.17",
+    "@volar/language-core": "~2.4.17",
     "alien-signals": "^2.0.5",
     "valype": "workspace:*"
   },

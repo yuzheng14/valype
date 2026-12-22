@@ -45,13 +45,13 @@
       "name": "@valype/language-core",
       "version": "0.1.0-beta.1",
       "dependencies": {
-        "@volar/language-core": "^2.4.17",
+        "@volar/language-core": "~2.4.17",
         "alien-signals": "^2.0.5",
         "valype": "workspace:*",
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@volar/typescript": "^2.4.17",
+        "@volar/typescript": "~2.4.17",
       },
       "peerDependencies": {
         "typescript": "^5",
@@ -62,7 +62,7 @@
       "version": "0.1.0-beta.1",
       "dependencies": {
         "@valype/language-core": "workspace:*",
-        "@volar/typescript": "^2.4.14",
+        "@volar/typescript": "~2.4.14",
       },
       "devDependencies": {
         "@types/bun": "latest",
